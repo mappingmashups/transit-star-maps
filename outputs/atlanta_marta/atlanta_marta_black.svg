@@ -45,6 +45,8 @@
     <use href="#star" transform="translate(1277.4 1426.1) scale(0.7905)" stroke-width="26.57"/>
       </g>
     </mask>
+    <mask id="over7" maskUnits="userSpaceOnUse" x="1137.6" y="2251" width="53" height="53"><rect x="1137.6" y="2251" width="53" height="53" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(1071.5 2195.6) scale(0.7905)" stroke-width="15.18"/></g></mask>
+    <mask id="over10" maskUnits="userSpaceOnUse" x="1031.6" y="2182.8" width="53" height="53"><rect x="1031.6" y="2182.8" width="53" height="53" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(1071.5 2195.6) scale(0.7905)" stroke-width="15.18"/></g></mask>
   </defs>
   <rect width="3000" height="3600" fill="#000000"/>
   <g mask="url(#gaps)" fill="none" stroke="#d3d3d3" stroke-width="8.4" stroke-linecap="round" stroke-linejoin="round">
@@ -94,10 +96,10 @@
     <use href="#star" transform="translate(879.9 2407.4) scale(0.5100)"><title>WEST END STATION</title></use>
     <use href="#star" transform="translate(1045.3 2269) scale(0.5100)"><title>GARNETT STATION</title></use>
     <use href="#star" transform="translate(1232.3 2253.9) scale(0.5100)"><title>KING MEMORIAL STATION</title></use>
-    <use href="#star" transform="translate(1138.6 2252) scale(0.5100)"><title>GEORGIA STATE STATION</title></use>
+    <g mask="url(#over7)"><use href="#star" transform="translate(1138.6 2252) scale(0.5100)"><title>GEORGIA STATE STATION</title></use></g>
     <use href="#star" transform="translate(585.3 2216) scale(0.5100)"><title>WEST LAKE STATION</title></use>
     <use href="#star" transform="translate(355 2202.2) scale(0.5100)"><title>HAMILTON E HOLMES STATION</title></use>
-    <use href="#star" transform="translate(1032.6 2183.8) scale(0.5100)"><title>SEC DISTRICT STATION</title></use>
+    <g mask="url(#over10)"><use href="#star" transform="translate(1032.6 2183.8) scale(0.5100)"><title>SEC DISTRICT STATION</title></use></g>
     <use href="#star" transform="translate(969.8 2179.5) scale(0.5100)"><title>VINE CITY STATION</title></use>
     <use href="#star" transform="translate(1447.9 2168.9) scale(0.5100)"><title>INMAN PARK-REYNOLDSTOWN STATION</title></use>
     <use href="#star" transform="translate(1122.5 2144.8) scale(0.5100)"><title>PEACHTREE CENTER STATION</title></use>

@@ -7,7 +7,8 @@
       <g fill="#000" stroke="#000" stroke-linejoin="round">
     <use href="#star" transform="translate(2716.1 3232.5) scale(0.7800)" stroke-width="26.92"/>
     <use href="#star" transform="translate(2670.1 2974.6) scale(0.7800)" stroke-width="26.92"/>
-    <use href="#star" transform="translate(2317 2826.3) scale(0.7800)" stroke-width="26.92"/>
+    <use href="#star" transform="translate(2328.5 2845.3) scale(0.7800)" stroke-width="26.92"/>
+    <use href="#star" transform="translate(2305.6 2807.2) scale(0.7800)" stroke-width="26.92"/>
     <use href="#star" transform="translate(2627.4 2804) scale(0.7800)" stroke-width="26.92"/>
     <use href="#star" transform="translate(2239.9 2780.7) scale(0.7800)" stroke-width="26.92"/>
     <use href="#star" transform="translate(2388.3 2695.2) scale(0.7800)" stroke-width="26.92"/>
@@ -28,14 +29,20 @@
     <use href="#star" transform="translate(2661.5 3434.6) scale(1.2090)" stroke-width="17.37"/>
     <use href="#star" transform="translate(2131.9 2679.4) scale(1.2090)" stroke-width="17.37"/>
     <use href="#star" transform="translate(400 771.4) scale(1.2090)" stroke-width="17.37"/>
-    <use href="#star" transform="translate(178.9 501.8) scale(1.2090)" stroke-width="17.37"/>
+    <use href="#star" transform="translate(178.7 497.9) scale(1.2090)" stroke-width="17.37"/>
     <use href="#star" transform="translate(601.1 44.5) scale(1.2090)" stroke-width="17.37"/>
       </g>
     </mask>
+    <mask id="over2" maskUnits="userSpaceOnUse" x="2327.5" y="2844.3" width="80" height="80"><rect x="2327.5" y="2844.3" width="80" height="80" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(2305.6 2807.2) scale(0.7800)" stroke-width="15.38"/></g></mask>
+    <mask id="over3" maskUnits="userSpaceOnUse" x="2304.6" y="2806.2" width="80" height="80"><rect x="2304.6" y="2806.2" width="80" height="80" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(2239.9 2780.7) scale(0.7800)" stroke-width="15.38"/></g></mask>
+    <mask id="over6" maskUnits="userSpaceOnUse" x="2387.3" y="2694.2" width="80" height="80"><rect x="2387.3" y="2694.2" width="80" height="80" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(2461.6 2691.5) scale(0.7800)" stroke-width="15.38"/></g></mask>
+    <mask id="over8" maskUnits="userSpaceOnUse" x="2244.2" y="2689.8" width="80" height="80"><rect x="2244.2" y="2689.8" width="80" height="80" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(2131.9 2679.4) scale(1.2090)" stroke-width="9.93"/></g></mask>
+    <mask id="over10" maskUnits="userSpaceOnUse" x="2094.6" y="2616.9" width="80" height="80"><rect x="2094.6" y="2616.9" width="80" height="80" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(2131.9 2679.4) scale(1.2090)" stroke-width="9.93"/></g></mask>
   </defs>
   
   <g mask="url(#gaps)" fill="none" stroke="#d3d3d3" stroke-width="8.4" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M239.3 562.3 L240 668.8"/>
+    <path d="M239.2 558.3 L240 668.8"/>
+    <path d="M2367.5 2884.3 L2344.6 2846.2"/>
     <path d="M661.5 105 L774.3 487.8"/>
     <path d="M774.3 487.8 L881.2 659.7"/>
     <path d="M2722 3495 L2755.1 3271.5"/>
@@ -57,20 +64,21 @@
     <path d="M1805.3 1968.2 L1534.2 1421.6"/>
     <path d="M1805.3 1968.2 L2243.4 2432"/>
     <path d="M2134.6 2656.9 L2243.4 2432"/>
-    <path d="M2356 2865.3 L2278.9 2819.7"/>
+    <path d="M2344.6 2846.2 L2278.9 2819.7"/>
     <path d="M2192.4 2739.9 L2278.9 2819.7"/>
   </g>
   <g fill="#ffffaa">
     <use href="#star" transform="translate(2716.1 3232.5) scale(0.7800)"><title>Escondido</title></use>
     <use href="#star" transform="translate(2670.1 2974.6) scale(0.7800)"><title>Murrieta/I-215 Station Option</title></use>
-    <use href="#star" transform="translate(2317 2826.3) scale(0.7800)"><title>Fullerton Station</title></use>
+    <g mask="url(#over2)"><use href="#star" transform="translate(2328.5 2845.3) scale(0.7800)"><title>Anaheim Station (ARTIC)</title></use></g>
+    <g mask="url(#over3)"><use href="#star" transform="translate(2305.6 2807.2) scale(0.7800)"><title>Fullerton Station</title></use></g>
     <use href="#star" transform="translate(2627.4 2804) scale(0.7800)"><title>March ARB Option</title></use>
     <use href="#star" transform="translate(2239.9 2780.7) scale(0.7800)"><title>Norwalk/Santa Fe Springs Stati</title></use>
-    <use href="#star" transform="translate(2388.3 2695.2) scale(0.7800)"><title>Pomona/First Option</title></use>
+    <g mask="url(#over6)"><use href="#star" transform="translate(2388.3 2695.2) scale(0.7800)"><title>Pomona/First Option</title></use></g>
     <use href="#star" transform="translate(2461.6 2691.5) scale(0.7800)"><title>Ontario Intl Airport</title></use>
-    <use href="#star" transform="translate(2245.2 2690.8) scale(0.7800)"><title>El Monte Transit Center</title></use>
+    <g mask="url(#over8)"><use href="#star" transform="translate(2245.2 2690.8) scale(0.7800)"><title>El Monte Transit Center</title></use></g>
     <use href="#star" transform="translate(2605.7 2666.9) scale(0.7800)"><title>City of San Bernardino</title></use>
-    <use href="#star" transform="translate(2095.6 2617.9) scale(0.7800)"><title>Burbank Airport Station</title></use>
+    <g mask="url(#over10)"><use href="#star" transform="translate(2095.6 2617.9) scale(0.7800)"><title>Burbank Airport Station</title></use></g>
     <use href="#star" transform="translate(2204.4 2393) scale(0.7800)"><title>Palmdale Station</title></use>
     <use href="#star" transform="translate(1766.3 1929.2) scale(0.7800)"><title>Bakersfield - F Street</title></use>
     <use href="#star" transform="translate(1495.2 1382.6) scale(0.7800)"><title>VTH Station</title></use>
@@ -84,7 +92,7 @@
     <use href="#star" transform="translate(2661.5 3434.6) scale(1.2090)"><title>San Diego Intl Airport</title></use>
     <use href="#star" transform="translate(2131.9 2679.4) scale(1.2090)"><title>Los Angeles Union Station</title></use>
     <use href="#star" transform="translate(400 771.4) scale(1.2090)"><title>San Jose Diridon Station</title></use>
-    <use href="#star" transform="translate(178.9 501.8) scale(1.2090)"><title>Transbay Transit Center</title></use>
+    <use href="#star" transform="translate(178.7 497.9) scale(1.2090)"><title>Transbay Transit Center</title></use>
     <use href="#star" transform="translate(601.1 44.5) scale(1.2090)"><title>Sacramento</title></use>
   </g>
 </svg>

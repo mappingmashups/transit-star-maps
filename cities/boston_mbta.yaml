@@ -10,7 +10,9 @@ source:
   route_types: [0, 1]
 style:
   star_size_in: 0.13
-  min_star_spacing_in: 0.1
+  # Show more of the downtown stations and the E branch's close-set stops
+  # (Brigham Circle and Fenwood Road are 110 m apart) as partial stars.
+  min_star_visible: 0.45
 stations:
   # The B, C and E branches run in the street with small median stops (MBTA
   # puts them in their own fare areas: fares are paid on board). They're

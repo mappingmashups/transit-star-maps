@@ -43,7 +43,7 @@ def build_network(cfg):
         stations, patterns, routes = gtfs.read(path, src)
         print(f"  {len(routes)} routes, {len(patterns)} stop patterns, {len(stations)} GTFS stations")
         proj = network.LocalProjection.around([(s["lon"], s["lat"]) for s in stations.values()])
-        mapping, stars = network.merge_stations(stations, cfg, proj)
+        mapping, stars = network.merge_stations(stations, cfg, proj, patterns)
         G = network.from_patterns(stars, mapping, patterns, proj)
         meta = {**fetch.source_meta(cfg), "routes": sorted(str(r) for r in routes["route_id"])}
     elif src["type"] == "linework":

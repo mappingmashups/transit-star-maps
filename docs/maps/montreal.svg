@@ -75,6 +75,7 @@
     <use href="#star" transform="translate(1567.9 1194.5) scale(0.9765)" stroke-width="21.51"/>
       </g>
     </mask>
+    <mask id="over25" maskUnits="userSpaceOnUse" x="2218.2" y="1822.9" width="65" height="65"><rect x="2218.2" y="1822.9" width="65" height="65" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(2260.6 1776) scale(0.6300)" stroke-width="19.05"/></g></mask>
   </defs>
   
   <g mask="url(#gaps)" fill="none" stroke="#d3d3d3" stroke-width="8.4" stroke-linecap="round" stroke-linejoin="round">
@@ -174,7 +175,7 @@
     <use href="#star" transform="translate(1520.3 1913.3) scale(0.6300)"><title>STATION UNIVERSITÉ DE MONTREAL</title></use>
     <use href="#star" transform="translate(2170.8 1903.9) scale(0.6300)"><title>STATION MCGILL</title></use>
     <use href="#star" transform="translate(2341.9 1861.3) scale(0.6300)"><title>STATION PLACE D&#x27;ARMES</title></use>
-    <use href="#star" transform="translate(2219.2 1823.9) scale(0.6300)"><title>STATION PLACE DES ARTS</title></use>
+    <g mask="url(#over25)"><use href="#star" transform="translate(2219.2 1823.9) scale(0.6300)"><title>STATION PLACE DES ARTS</title></use></g>
     <use href="#star" transform="translate(756.9 1820.3) scale(0.6300)"><title>STATION DU COLLÈGE</title></use>
     <use href="#star" transform="translate(2384.3 1786.9) scale(0.6300)"><title>STATION CHAMPS DE MARS</title></use>
     <use href="#star" transform="translate(1605.8 1783.6) scale(0.6300)"><title>STATION ÉDOUARD-MONTPETIT</title></use>

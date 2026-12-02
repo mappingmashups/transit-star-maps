@@ -12,7 +12,6 @@ source:
   route_types: [0, 1]
   include_routes: ["^(1|2|4|5|6)$", "^Line [1-6]\\b"]
 style:
-  min_star_spacing_in: 0.12
   star_size_in: 0.15
 stations:
   # Kennedy is the end of both Line 2 and Line 5.

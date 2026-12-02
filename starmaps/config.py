@@ -91,8 +91,15 @@ DEFAULTS = {
         "large_star_scale": 1.55,
         "minor_star_size_in": 0.07,  # rank 0; 0 hides minor stops entirely
         "gap_in": 0.035,  # clear space cut out of the lines around each star
+        # Where stars overlap, clear space cut out of the lower star around
+        # the one on top, so each still reads as its own star.
+        "star_gap_in": 0.02,
+        # A star that the stars over it would hide so much that its largest
+        # visible piece is less than this share of it is combined with the
+        # star covering it (0 = never).
+        "min_star_visible": 0.65,
         # Stars closer than this on the page are drawn as one (0 = keep all).
-        # For systems with a dense downtown core.
+        # Older approach for dense downtowns; min_star_visible usually does better.
         "min_star_spacing_in": 0,
     },
 }

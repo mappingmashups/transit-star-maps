@@ -22,8 +22,9 @@
     <use href="#star" transform="translate(1099.9 1608.1) scale(0.5100)" stroke-width="41.18"/>
     <use href="#star" transform="translate(995.9 1602.5) scale(0.5100)" stroke-width="41.18"/>
     <use href="#star" transform="translate(1620 1486.9) scale(0.5100)" stroke-width="41.18"/>
-    <use href="#star" transform="translate(953.8 1476.4) scale(0.5100)" stroke-width="41.18"/>
-    <use href="#star" transform="translate(1634.8 1429.9) scale(0.5100)" stroke-width="41.18"/>
+    <use href="#star" transform="translate(952.2 1463.6) scale(0.5100)" stroke-width="41.18"/>
+    <use href="#star" transform="translate(1615.7 1439.2) scale(0.5100)" stroke-width="41.18"/>
+    <use href="#star" transform="translate(1653.9 1420.6) scale(0.5100)" stroke-width="41.18"/>
     <use href="#star" transform="translate(1028.1 1412.9) scale(0.5100)" stroke-width="41.18"/>
     <use href="#star" transform="translate(1677.7 1381.2) scale(0.5100)" stroke-width="41.18"/>
     <use href="#star" transform="translate(1737 1376.6) scale(0.5100)" stroke-width="41.18"/>
@@ -40,16 +41,21 @@
     <use href="#star" transform="translate(1017 429.2) scale(0.5100)" stroke-width="41.18"/>
     <use href="#star" transform="translate(1054.2 286.9) scale(0.5100)" stroke-width="41.18"/>
     <use href="#star" transform="translate(1145.9 79.5) scale(0.5100)" stroke-width="41.18"/>
-    <use href="#star" transform="translate(970.8 1525) scale(0.7905)" stroke-width="26.57"/>
+    <use href="#star" transform="translate(978.1 1539.3) scale(0.7905)" stroke-width="26.57"/>
       </g>
     </mask>
+    <mask id="over15" maskUnits="userSpaceOnUse" x="994.9" y="1601.5" width="53" height="53"><rect x="994.9" y="1601.5" width="53" height="53" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(978.1 1539.3) scale(0.7905)" stroke-width="15.18"/></g></mask>
+    <mask id="over16" maskUnits="userSpaceOnUse" x="1619" y="1485.9" width="53" height="53"><rect x="1619" y="1485.9" width="53" height="53" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(1615.7 1439.2) scale(0.5100)" stroke-width="23.53"/></g></mask>
+    <mask id="over18" maskUnits="userSpaceOnUse" x="1614.7" y="1438.2" width="53" height="53"><rect x="1614.7" y="1438.2" width="53" height="53" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(1653.9 1420.6) scale(0.5100)" stroke-width="23.53"/></g></mask>
+    <mask id="over19" maskUnits="userSpaceOnUse" x="1652.9" y="1419.6" width="53" height="53"><rect x="1652.9" y="1419.6" width="53" height="53" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(1677.7 1381.2) scale(0.5100)" stroke-width="23.53"/></g></mask>
+    <mask id="over27" maskUnits="userSpaceOnUse" x="1991.6" y="1084.8" width="53" height="53"><rect x="1991.6" y="1084.8" width="53" height="53" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(1952.8 1056.2) scale(0.5100)" stroke-width="23.53"/></g></mask>
   </defs>
   <rect width="3000" height="3600" fill="#000000"/>
   <g mask="url(#gaps)" fill="none" stroke="#d3d3d3" stroke-width="8.4" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M979.3 1501.9 L1053.6 1438.4"/>
-    <path d="M979.3 1501.9 L1010.3 1564.6"/>
-    <path d="M1010.3 1564.6 L1125.4 1633.6"/>
-    <path d="M1010.3 1564.6 L1021.4 1628"/>
+    <path d="M977.7 1489.1 L1053.6 1438.4"/>
+    <path d="M977.7 1489.1 L1017.7 1578.8"/>
+    <path d="M1017.7 1578.8 L1125.4 1633.6"/>
+    <path d="M1017.7 1578.8 L1021.4 1628"/>
     <path d="M1021.4 1628 L1020.3 1696.1"/>
     <path d="M1020.3 1696.1 L1093 1708"/>
     <path d="M1093 1708 L1156.6 1726.9"/>
@@ -62,8 +68,9 @@
     <path d="M1125.4 1633.6 L1452.5 1648.1"/>
     <path d="M1452.5 1648.1 L1649 1659.2"/>
     <path d="M1649 1659.2 L1645.5 1512.4"/>
-    <path d="M1645.5 1512.4 L1660.3 1455.4"/>
-    <path d="M1660.3 1455.4 L1703.2 1406.7"/>
+    <path d="M1645.5 1512.4 L1641.2 1464.7"/>
+    <path d="M1641.2 1464.7 L1679.4 1446.1"/>
+    <path d="M1679.4 1446.1 L1703.2 1406.7"/>
     <path d="M1703.2 1406.7 L1762.5 1402.1"/>
     <path d="M1762.5 1402.1 L1884.9 1321.5"/>
     <path d="M1884.9 1321.5 L1909.1 1263.6"/>
@@ -98,10 +105,11 @@
     <use href="#star" transform="translate(1623.5 1633.7) scale(0.5100)"><title>South Bellevue</title></use>
     <use href="#star" transform="translate(1427 1622.6) scale(0.5100)"><title>Mercer Island</title></use>
     <use href="#star" transform="translate(1099.9 1608.1) scale(0.5100)"><title>Judkins Park</title></use>
-    <use href="#star" transform="translate(995.9 1602.5) scale(0.5100)"><title>Stadium</title></use>
-    <use href="#star" transform="translate(1620 1486.9) scale(0.5100)"><title>East Main</title></use>
-    <use href="#star" transform="translate(953.8 1476.4) scale(0.5100)"><title>Westlake</title></use>
-    <use href="#star" transform="translate(1634.8 1429.9) scale(0.5100)"><title>Bellevue Downtown</title></use>
+    <g mask="url(#over15)"><use href="#star" transform="translate(995.9 1602.5) scale(0.5100)"><title>Stadium</title></use></g>
+    <g mask="url(#over16)"><use href="#star" transform="translate(1620 1486.9) scale(0.5100)"><title>East Main</title></use></g>
+    <use href="#star" transform="translate(952.2 1463.6) scale(0.5100)"><title>Westlake</title></use>
+    <g mask="url(#over18)"><use href="#star" transform="translate(1615.7 1439.2) scale(0.5100)"><title>Bellevue Downtown</title></use></g>
+    <g mask="url(#over19)"><use href="#star" transform="translate(1653.9 1420.6) scale(0.5100)"><title>Wilburton</title></use></g>
     <use href="#star" transform="translate(1028.1 1412.9) scale(0.5100)"><title>Capitol Hill</title></use>
     <use href="#star" transform="translate(1677.7 1381.2) scale(0.5100)"><title>Spring District</title></use>
     <use href="#star" transform="translate(1737 1376.6) scale(0.5100)"><title>BelRed</title></use>
@@ -109,7 +117,7 @@
     <use href="#star" transform="translate(1883.6 1238.1) scale(0.5100)"><title>Redmond Technology</title></use>
     <use href="#star" transform="translate(1103.7 1204.4) scale(0.5100)"><title>Univ of Washington</title></use>
     <use href="#star" transform="translate(1056.2 1133.2) scale(0.5100)"><title>U District</title></use>
-    <use href="#star" transform="translate(1992.6 1085.8) scale(0.5100)"><title>Marymoor Village</title></use>
+    <g mask="url(#over27)"><use href="#star" transform="translate(1992.6 1085.8) scale(0.5100)"><title>Marymoor Village</title></use></g>
     <use href="#star" transform="translate(1952.8 1056.2) scale(0.5100)"><title>Downtown Redmond</title></use>
     <use href="#star" transform="translate(1047.9 1022.6) scale(0.5100)"><title>Roosevelt</title></use>
     <use href="#star" transform="translate(991.8 843.3) scale(0.5100)"><title>Northgate</title></use>
@@ -118,6 +126,6 @@
     <use href="#star" transform="translate(1017 429.2) scale(0.5100)"><title>Shoreline North/185th</title></use>
     <use href="#star" transform="translate(1054.2 286.9) scale(0.5100)"><title>Mountlake Terrace</title></use>
     <use href="#star" transform="translate(1145.9 79.5) scale(0.5100)"><title>Lynnwood City Center</title></use>
-    <use href="#star" transform="translate(970.8 1525) scale(0.7905)"><title>Int&#x27;l Dist/Chinatown</title></use>
+    <use href="#star" transform="translate(978.1 1539.3) scale(0.7905)"><title>Int&#x27;l Dist/Chinatown</title></use>
   </g>
 </svg>

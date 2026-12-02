@@ -12,7 +12,9 @@ import re
 from html import escape
 from pathlib import Path
 
-from shapely.geometry import LineString
+from shapely import STRtree
+from shapely.geometry import LineString, Polygon
+from shapely.ops import unary_union
 
 from .config import OUTPUT_DIR, STAR_SVG
 
@@ -116,9 +118,16 @@ def declutter(stations, segments, min_px, px_per_m, rank_scale=None):
         _, i, j = best
         clusters[i] += clusters.pop(j)
 
+    return _combine(clusters, segments, center)
+
+
+def _combine(clusters, segments, place):
+    """One star per cluster, at `place(cluster)`, named after its main
+    station (the largest, best connected). Lines are reattached to the new
+    stars, and lines inside a cluster dropped."""
     new_stations, rep = [], {}
     for c in clusters:
-        x, y = center(c)
+        x, y = place(c)
         main = max(c, key=lambda s: (s["rank"], s.get("degree", 0)))
         new_stations.append({**main, "x": x, "y": y, "rank": max(s["rank"] for s in c)})
         for s in c:
@@ -129,7 +138,7 @@ def declutter(stations, segments, min_px, px_per_m, rank_scale=None):
         if a is not None and a is b:
             continue
         coords = list(seg["geometry"].coords)
-        for end, idx in ((a, 0), (b, -1)):
+        for end in (a, b):
             if end is None:
                 continue
             # Pin whichever end of the line is nearer this star.
@@ -137,6 +146,60 @@ def declutter(stations, segments, min_px, px_per_m, rank_scale=None):
             coords[near] = (end["x"], end["y"])
         new_segments.append({**seg, "geometry": LineString(coords)})
     return new_stations, new_segments
+
+
+# The star outline as a polygon (its points and notches, in the 100 x 100
+# box of assets/star.svg), for working out how much of a star shows.
+_STAR_POLY = [(50, 0), (65.5, 33.1), (100, 39.3), (73.7, 62.6), (77, 100), (50, 80.8),
+              (23, 100), (26.2, 62.5), (0, 39.3), (34.5, 33.1)]
+
+
+def draw_order(stations):
+    """Bottom to top: big stars last, so they sit on top where stars touch."""
+    return sorted(stations, key=lambda s: (s["rank"], s["y"]))
+
+
+def bury_hidden(stations, segments, to_px, sizes, star_gap, min_visible):
+    """Combine stars that the stars drawn over them would mostly hide.
+
+    Overlapping stars are drawn with the upper star (plus `star_gap`) cut out
+    of the lower one, so a lower star can show only partly. When the largest
+    visible piece of a star is less than `min_visible` of the whole star, it
+    is merged into the star covering most of it, which keeps its place.
+    Repeats until every star shows enough of itself.
+    """
+    if min_visible <= 0:
+        return stations, segments
+
+    def poly(s):
+        size = sizes.get(s["rank"], sizes[1])
+        x, y = to_px(s["x"], s["y"])
+        return Polygon([(x + (px - 50) * size / 100, y + (py - 50) * size / 100) for px, py in _STAR_POLY])
+
+    while True:
+        order = draw_order(stations)
+        polys = [poly(s) for s in order]
+        tree = STRtree(polys)
+        worst = None
+        for i, p in enumerate(polys):
+            above = [j for j in tree.query(p.buffer(star_gap)) if j > i]
+            if not above:
+                continue
+            covers = {j: polys[j].buffer(star_gap) for j in above}
+            rest = p.difference(unary_union(list(covers.values())))
+            pieces = getattr(rest, "geoms", [rest])
+            visible = max((g.area for g in pieces), default=0) / p.area
+            if visible < min_visible and (worst is None or visible < worst[0]):
+                top = max(above, key=lambda j: covers[j].intersection(p).area)
+                worst = (visible, i, top)
+        if worst is None:
+            return stations, segments
+        _, i, top = worst
+        lower, upper = order[i], order[top]
+        clusters = [[s] for s in stations if s is not lower and s is not upper] + [[upper, lower]]
+        stations, segments = _combine(
+            clusters, segments, lambda c: (c[0]["x"], c[0]["y"]) if len(c) == 1 else (upper["x"], upper["y"])
+        )
 
 
 def svg(stations, segments, cfg, variant: str = "black") -> str:
@@ -152,6 +215,9 @@ def svg(stations, segments, cfg, variant: str = "black") -> str:
         {0: st["minor_star_size_in"] / st["star_size_in"], 1: 1.0,
          2: st["large_star_size_in"] / st["star_size_in"]},
     )
+    sizes = {0: st["minor_star_size_in"] * dpi, 1: st["star_size_in"] * dpi, 2: st["large_star_size_in"] * dpi}
+    star_gap = st["star_gap_in"] * dpi
+    stations, segments = bury_hidden(stations, segments, to_px, sizes, star_gap, st["min_star_visible"])
     if st["line_style"] == "straight":
         # Constellation-chart style: a straight stroke from star to star.
         segments = [
@@ -160,23 +226,42 @@ def svg(stations, segments, cfg, variant: str = "black") -> str:
         ]
     line_w = st["line_width_in"] * dpi
     gap = st["gap_in"] * dpi
-    sizes = {0: st["minor_star_size_in"] * dpi, 1: st["star_size_in"] * dpi, 2: st["large_star_size_in"] * dpi}
 
     def star_transform(s):
         size = sizes.get(s["rank"], sizes[1])
         x, y = to_px(s["x"], s["y"])
         return size, f"translate({_fmt(x - size / 2)} {_fmt(y - size / 2)}) scale({size / 100:.4f})"
 
-    # Big stars last so they sit on top where stars touch.
-    ordered = sorted(stations, key=lambda s: (s["rank"], s["y"]))
-    cut, stars = [], []
-    for s in ordered:
-        size, tf = star_transform(s)
+    placed = [(s, *star_transform(s), to_px(s["x"], s["y"])) for s in draw_order(stations)]
+    cut, stars, star_masks = [], [], []
+    for n, (s, size, tf, xy) in enumerate(placed):
         # The stroke is centered on the outline, so it is twice the gap, in star units.
         # Smaller stars get a proportionally smaller gap.
         g = gap * min(1.0, size / sizes[1])
         cut.append(f'<use href="#star" transform="{tf}" stroke-width="{2 * g * 100 / size:.2f}"/>')
-        stars.append(f'<use href="#star" transform="{tf}"><title>{escape(s["name"])}</title></use>')
+        # Where a star overlaps one drawn after it, cut the later star's
+        # outline (plus a gap) out of it, so both read as separate stars and
+        # the lower one shows only partly.
+        above = [
+            (size2, tf2)
+            for _, size2, tf2, xy2 in placed[n + 1:]
+            if math.dist(xy, xy2) < (size + size2) / 2 + star_gap
+        ]
+        use = f'<use href="#star" transform="{tf}"><title>{escape(s["name"])}</title></use>'
+        if above:
+            x0, y0 = xy[0] - size / 2, xy[1] - size / 2
+            shapes = "".join(
+                f'<use href="#star" transform="{tf2}" stroke-width="{2 * star_gap * 100 / size2:.2f}"/>'
+                for size2, tf2 in above
+            )
+            star_masks.append(
+                f'<mask id="over{n}" maskUnits="userSpaceOnUse" x="{_fmt(x0 - 1)}" y="{_fmt(y0 - 1)}" '
+                f'width="{_fmt(size + 2)}" height="{_fmt(size + 2)}">'
+                f'<rect x="{_fmt(x0 - 1)}" y="{_fmt(y0 - 1)}" width="{_fmt(size + 2)}" height="{_fmt(size + 2)}" fill="#fff"/>'
+                f'<g fill="#000" stroke="#000" stroke-linejoin="round">{shapes}</g></mask>'
+            )
+            use = f'<g mask="url(#over{n})">{use}</g>'
+        stars.append(use)
 
     paths = []
     for seg in segments:
@@ -196,6 +281,7 @@ def svg(stations, segments, cfg, variant: str = "black") -> str:
     {nl.join(cut)}
       </g>
     </mask>
+    {nl.join(star_masks)}
   </defs>
   {bg}
   <g mask="url(#gaps)" fill="none" stroke="{st["line_color"]}" stroke-width="{_fmt(line_w)}" stroke-linecap="round" stroke-linejoin="round">

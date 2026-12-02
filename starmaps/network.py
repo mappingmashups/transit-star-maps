@@ -75,8 +75,13 @@ def _key(name_or_id: str) -> str:
     return str(name_or_id).strip().lower()
 
 
-def merge_stations(stations: dict, cfg: dict, proj: LocalProjection):
+def merge_stations(stations: dict, cfg: dict, proj: LocalProjection, patterns=()):
     """Cluster stations into stars.
+
+    Stations within `merge_distance_m` become one star, unless a train runs
+    directly from one to the other (consecutive stops in any of `patterns`):
+    those are separate stations that happen to be close, like Brigham Circle
+    and Fenwood Road on Boston's Green Line, not one station listed twice.
 
     Returns (mapping original id -> star id, stars dict). Stations listed in
     `stations.drop` map to None.
@@ -97,13 +102,14 @@ def merge_stations(stations: dict, cfg: dict, proj: LocalProjection):
         if ra != rb:
             parent[max(ra, rb)] = min(ra, rb)
 
+    adjacent = {frozenset(p) for pat in patterns for p in zip(pat["stations"], pat["stations"][1:])}
     pts = {i: proj.xy(stations[i]["lon"], stations[i]["lat"]) for i in ids}
     if ids:
         tree = STRtree([Point(pts[i]) for i in ids])
         d = scfg["merge_distance_m"]
         for n, i in enumerate(ids):
             for m in tree.query(Point(pts[i]).buffer(d)):
-                if m != n and math.dist(pts[i], pts[ids[m]]) <= d:
+                if m != n and math.dist(pts[i], pts[ids[m]]) <= d and frozenset((i, ids[m])) not in adjacent:
                     union(i, ids[m])
 
     if scfg.get("name_strip"):

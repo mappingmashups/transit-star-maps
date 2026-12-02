@@ -5,7 +5,7 @@
     <mask id="gaps" maskUnits="userSpaceOnUse" x="0" y="0" width="3000" height="2027">
       <rect width="3000" height="2027" fill="#fff"/>
       <g fill="#000" stroke="#000" stroke-linejoin="round">
-    <use href="#star" transform="translate(1219.2 1892.2) scale(0.3600)" stroke-width="58.33"/>
+    <use href="#star" transform="translate(1226.6 1878.9) scale(0.3600)" stroke-width="58.33"/>
     <use href="#star" transform="translate(1226.7 1841.5) scale(0.3600)" stroke-width="58.33"/>
     <use href="#star" transform="translate(1226.8 1808.6) scale(0.3600)" stroke-width="58.33"/>
     <use href="#star" transform="translate(1225.1 1727.1) scale(0.3600)" stroke-width="58.33"/>
@@ -35,9 +35,10 @@
     <use href="#star" transform="translate(693.1 905.1) scale(0.3600)" stroke-width="58.33"/>
     <use href="#star" transform="translate(1023.3 903) scale(0.3600)" stroke-width="58.33"/>
     <use href="#star" transform="translate(1023.7 838.8) scale(0.3600)" stroke-width="58.33"/>
-    <use href="#star" transform="translate(682.4 820.9) scale(0.3600)" stroke-width="58.33"/>
+    <use href="#star" transform="translate(688.7 833.8) scale(0.3600)" stroke-width="58.33"/>
+    <use href="#star" transform="translate(676.1 808.1) scale(0.3600)" stroke-width="58.33"/>
     <use href="#star" transform="translate(87 786.3) scale(0.3600)" stroke-width="58.33"/>
-    <use href="#star" transform="translate(852.6 769.1) scale(0.3600)" stroke-width="58.33"/>
+    <use href="#star" transform="translate(841.7 769.1) scale(0.3600)" stroke-width="58.33"/>
     <use href="#star" transform="translate(776.1 768.5) scale(0.3600)" stroke-width="58.33"/>
     <use href="#star" transform="translate(1024.7 762.9) scale(0.3600)" stroke-width="58.33"/>
     <use href="#star" transform="translate(892.4 751.5) scale(0.3600)" stroke-width="58.33"/>
@@ -48,21 +49,26 @@
     <use href="#star" transform="translate(977.8 730.4) scale(0.3600)" stroke-width="58.33"/>
     <use href="#star" transform="translate(473.8 724.5) scale(0.3600)" stroke-width="58.33"/>
     <use href="#star" transform="translate(171.3 723.1) scale(0.3600)" stroke-width="58.33"/>
+    <use href="#star" transform="translate(909.5 719.9) scale(0.3600)" stroke-width="58.33"/>
     <use href="#star" transform="translate(416.2 717.9) scale(0.3600)" stroke-width="58.33"/>
-    <use href="#star" transform="translate(917.6 710.7) scale(0.3600)" stroke-width="58.33"/>
     <use href="#star" transform="translate(232.6 706.5) scale(0.3600)" stroke-width="58.33"/>
+    <use href="#star" transform="translate(925.6 701.6) scale(0.3600)" stroke-width="58.33"/>
     <use href="#star" transform="translate(1307.7 701.2) scale(0.3600)" stroke-width="58.33"/>
-    <use href="#star" transform="translate(1346.6 700.9) scale(0.3600)" stroke-width="58.33"/>
+    <use href="#star" transform="translate(1333.9 701) scale(0.3600)" stroke-width="58.33"/>
+    <use href="#star" transform="translate(1359.3 700.9) scale(0.3600)" stroke-width="58.33"/>
     <use href="#star" transform="translate(1216.9 696.7) scale(0.3600)" stroke-width="58.33"/>
     <use href="#star" transform="translate(303.1 690) scale(0.3600)" stroke-width="58.33"/>
     <use href="#star" transform="translate(339.6 683.7) scale(0.3600)" stroke-width="58.33"/>
     <use href="#star" transform="translate(1149.5 653.8) scale(0.3600)" stroke-width="58.33"/>
-    <use href="#star" transform="translate(1101.4 637.1) scale(0.3600)" stroke-width="58.33"/>
-    <use href="#star" transform="translate(1003.3 612.7) scale(0.3600)" stroke-width="58.33"/>
+    <use href="#star" transform="translate(1113.3 638) scale(0.3600)" stroke-width="58.33"/>
+    <use href="#star" transform="translate(1089.5 636.1) scale(0.3600)" stroke-width="58.33"/>
+    <use href="#star" transform="translate(1013.6 603.1) scale(0.3600)" stroke-width="58.33"/>
     <use href="#star" transform="translate(904.9 596.3) scale(0.3600)" stroke-width="58.33"/>
-    <use href="#star" transform="translate(790.8 571.8) scale(0.3600)" stroke-width="58.33"/>
+    <use href="#star" transform="translate(777 571.9) scale(0.3600)" stroke-width="58.33"/>
+    <use href="#star" transform="translate(804.6 571.7) scale(0.3600)" stroke-width="58.33"/>
     <use href="#star" transform="translate(646.1 569.3) scale(0.3600)" stroke-width="58.33"/>
     <use href="#star" transform="translate(579.3 565.7) scale(0.3600)" stroke-width="58.33"/>
+    <use href="#star" transform="translate(1052.2 562.5) scale(0.3600)" stroke-width="58.33"/>
     <use href="#star" transform="translate(528.2 557.1) scale(0.3600)" stroke-width="58.33"/>
     <use href="#star" transform="translate(841.6 504.8) scale(0.3600)" stroke-width="58.33"/>
     <use href="#star" transform="translate(1110.5 485.1) scale(0.3600)" stroke-width="58.33"/>
@@ -86,27 +92,55 @@
     <use href="#star" transform="translate(2294 235.4) scale(0.3600)" stroke-width="58.33"/>
     <use href="#star" transform="translate(2350.5 230.9) scale(0.3600)" stroke-width="58.33"/>
     <use href="#star" transform="translate(574.3 216.4) scale(0.3600)" stroke-width="58.33"/>
+    <use href="#star" transform="translate(1383 208.8) scale(0.3600)" stroke-width="58.33"/>
     <use href="#star" transform="translate(1831.8 204.3) scale(0.3600)" stroke-width="58.33"/>
-    <use href="#star" transform="translate(1384.4 194.2) scale(0.3600)" stroke-width="58.33"/>
     <use href="#star" transform="translate(1635.7 182.3) scale(0.3600)" stroke-width="58.33"/>
+    <use href="#star" transform="translate(1385.7 179.6) scale(0.3600)" stroke-width="58.33"/>
     <use href="#star" transform="translate(1446.5 163.9) scale(0.3600)" stroke-width="58.33"/>
     <use href="#star" transform="translate(1510.7 161.2) scale(0.3600)" stroke-width="58.33"/>
     <use href="#star" transform="translate(521.4 87) scale(0.3600)" stroke-width="58.33"/>
     <use href="#star" transform="translate(1035.2 1168.4) scale(0.5580)" stroke-width="37.63"/>
-    <use href="#star" transform="translate(502 1077.8) scale(0.5580)" stroke-width="37.63"/>
+    <use href="#star" transform="translate(501.9 1088) scale(0.5580)" stroke-width="37.63"/>
     <use href="#star" transform="translate(667.9 740.3) scale(0.5580)" stroke-width="37.63"/>
-    <use href="#star" transform="translate(941.7 639.5) scale(0.5580)" stroke-width="37.63"/>
+    <use href="#star" transform="translate(927.9 657.3) scale(0.5580)" stroke-width="37.63"/>
+    <use href="#star" transform="translate(955.5 621.6) scale(0.5580)" stroke-width="37.63"/>
     <use href="#star" transform="translate(1031.3 620.7) scale(0.5580)" stroke-width="37.63"/>
-    <use href="#star" transform="translate(1045.3 570) scale(0.5580)" stroke-width="37.63"/>
+    <use href="#star" transform="translate(1048.3 587.4) scale(0.5580)" stroke-width="37.63"/>
     <use href="#star" transform="translate(837.6 557.6) scale(0.5580)" stroke-width="37.63"/>
       </g>
     </mask>
+    <mask id="over0" maskUnits="userSpaceOnUse" x="1225.6" y="1877.9" width="38" height="38"><rect x="1225.6" y="1877.9" width="38" height="38" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(1226.7 1841.5) scale(0.3600)" stroke-width="33.33"/></g></mask>
+    <mask id="over1" maskUnits="userSpaceOnUse" x="1225.7" y="1840.5" width="38" height="38"><rect x="1225.7" y="1840.5" width="38" height="38" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(1226.8 1808.6) scale(0.3600)" stroke-width="33.33"/></g></mask>
+    <mask id="over12" maskUnits="userSpaceOnUse" x="480.8" y="1230.7" width="38" height="38"><rect x="480.8" y="1230.7" width="38" height="38" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(477.9 1199.3) scale(0.3600)" stroke-width="33.33"/></g></mask>
+    <mask id="over17" maskUnits="userSpaceOnUse" x="839.3" y="1174.2" width="38" height="38"><rect x="839.3" y="1174.2" width="38" height="38" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(880.5 1175.1) scale(0.3600)" stroke-width="33.33"/></g></mask>
+    <mask id="over30" maskUnits="userSpaceOnUse" x="687.7" y="832.8" width="38" height="38"><rect x="687.7" y="832.8" width="38" height="38" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(676.1 808.1) scale(0.3600)" stroke-width="33.33"/></g></mask>
+    <mask id="over36" maskUnits="userSpaceOnUse" x="891.4" y="750.5" width="38" height="38"><rect x="891.4" y="750.5" width="38" height="38" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(909.5 719.9) scale(0.3600)" stroke-width="33.33"/></g></mask>
+    <mask id="over38" maskUnits="userSpaceOnUse" x="634.7" y="741.6" width="38" height="38"><rect x="634.7" y="741.6" width="38" height="38" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(601.5 738.8) scale(0.3600)" stroke-width="33.33"/><use href="#star" transform="translate(667.9 740.3) scale(0.5580)" stroke-width="21.51"/></g></mask>
+    <mask id="over44" maskUnits="userSpaceOnUse" x="908.5" y="718.9" width="38" height="38"><rect x="908.5" y="718.9" width="38" height="38" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(925.6 701.6) scale(0.3600)" stroke-width="33.33"/></g></mask>
+    <mask id="over47" maskUnits="userSpaceOnUse" x="924.6" y="700.6" width="38" height="38"><rect x="924.6" y="700.6" width="38" height="38" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(927.9 657.3) scale(0.5580)" stroke-width="21.51"/></g></mask>
+    <mask id="over48" maskUnits="userSpaceOnUse" x="1306.7" y="700.2" width="38" height="38"><rect x="1306.7" y="700.2" width="38" height="38" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(1333.9 701) scale(0.3600)" stroke-width="33.33"/></g></mask>
+    <mask id="over49" maskUnits="userSpaceOnUse" x="1332.9" y="700" width="38" height="38"><rect x="1332.9" y="700" width="38" height="38" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(1359.3 700.9) scale(0.3600)" stroke-width="33.33"/></g></mask>
+    <mask id="over52" maskUnits="userSpaceOnUse" x="302.1" y="689" width="38" height="38"><rect x="302.1" y="689" width="38" height="38" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(339.6 683.7) scale(0.3600)" stroke-width="33.33"/></g></mask>
+    <mask id="over54" maskUnits="userSpaceOnUse" x="1148.5" y="652.8" width="38" height="38"><rect x="1148.5" y="652.8" width="38" height="38" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(1113.3 638) scale(0.3600)" stroke-width="33.33"/></g></mask>
+    <mask id="over55" maskUnits="userSpaceOnUse" x="1112.3" y="637" width="38" height="38"><rect x="1112.3" y="637" width="38" height="38" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(1089.5 636.1) scale(0.3600)" stroke-width="33.33"/></g></mask>
+    <mask id="over56" maskUnits="userSpaceOnUse" x="1088.5" y="635.1" width="38" height="38"><rect x="1088.5" y="635.1" width="38" height="38" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(1031.3 620.7) scale(0.5580)" stroke-width="21.51"/><use href="#star" transform="translate(1048.3 587.4) scale(0.5580)" stroke-width="21.51"/></g></mask>
+    <mask id="over57" maskUnits="userSpaceOnUse" x="1012.6" y="602.1" width="38" height="38"><rect x="1012.6" y="602.1" width="38" height="38" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(1031.3 620.7) scale(0.5580)" stroke-width="21.51"/><use href="#star" transform="translate(1048.3 587.4) scale(0.5580)" stroke-width="21.51"/></g></mask>
+    <mask id="over59" maskUnits="userSpaceOnUse" x="776" y="570.9" width="38" height="38"><rect x="776" y="570.9" width="38" height="38" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(804.6 571.7) scale(0.3600)" stroke-width="33.33"/></g></mask>
+    <mask id="over60" maskUnits="userSpaceOnUse" x="803.6" y="570.7" width="38" height="38"><rect x="803.6" y="570.7" width="38" height="38" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(837.6 557.6) scale(0.5580)" stroke-width="21.51"/></g></mask>
+    <mask id="over63" maskUnits="userSpaceOnUse" x="1051.2" y="561.5" width="38" height="38"><rect x="1051.2" y="561.5" width="38" height="38" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(1048.3 587.4) scale(0.5580)" stroke-width="21.51"/></g></mask>
+    <mask id="over66" maskUnits="userSpaceOnUse" x="1109.5" y="484.1" width="38" height="38"><rect x="1109.5" y="484.1" width="38" height="38" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(1137.7 456.6) scale(0.3600)" stroke-width="33.33"/></g></mask>
+    <mask id="over68" maskUnits="userSpaceOnUse" x="840.5" y="443.1" width="38" height="38"><rect x="840.5" y="443.1" width="38" height="38" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(841.5 408.7) scale(0.3600)" stroke-width="33.33"/></g></mask>
+    <mask id="over83" maskUnits="userSpaceOnUse" x="1382.4" y="245.8" width="38" height="38"><rect x="1382.4" y="245.8" width="38" height="38" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(1383 208.8) scale(0.3600)" stroke-width="33.33"/></g></mask>
+    <mask id="over87" maskUnits="userSpaceOnUse" x="1382" y="207.8" width="38" height="38"><rect x="1382" y="207.8" width="38" height="38" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(1385.7 179.6) scale(0.3600)" stroke-width="33.33"/></g></mask>
+    <mask id="over97" maskUnits="userSpaceOnUse" x="926.9" y="656.3" width="57.8" height="57.8"><rect x="926.9" y="656.3" width="57.8" height="57.8" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(955.5 621.6) scale(0.5580)" stroke-width="21.51"/></g></mask>
+    <mask id="over99" maskUnits="userSpaceOnUse" x="1030.3" y="619.7" width="57.8" height="57.8"><rect x="1030.3" y="619.7" width="57.8" height="57.8" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(1048.3 587.4) scale(0.5580)" stroke-width="21.51"/></g></mask>
   </defs>
   <rect width="3000" height="2027" fill="#000000"/>
   <g mask="url(#gaps)" fill="none" stroke="#d3d3d3" stroke-width="8.4" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M1237.2 1910.2 L1244.7 1859.5"/>
+    <path d="M1244.8 1918.9 L1244.6 1896.9"/>
+    <path d="M1244.6 1896.9 L1244.7 1859.5"/>
     <path d="M1244.7 1859.5 L1244.8 1826.6"/>
-    <path d="M1244.7 1859.5 L1237.2 1910.2"/>
+    <path d="M1244.7 1859.5 L1244.6 1896.9"/>
     <path d="M1244.8 1826.6 L1243.1 1745.1"/>
     <path d="M1243.1 1745.1 L1219.5 1687.1"/>
     <path d="M1219.5 1687.1 L1163.1 1558.4"/>
@@ -125,17 +159,17 @@
     <path d="M1041.3 921 L1041.7 856.8"/>
     <path d="M1041.7 856.8 L1042.7 780.9"/>
     <path d="M1042.7 780.9 L995.8 748.4"/>
-    <path d="M995.8 748.4 L935.6 728.7"/>
-    <path d="M935.6 728.7 L969.6 667.4"/>
-    <path d="M969.6 667.4 L935.6 728.7"/>
-    <path d="M969.6 667.4 L922.9 614.3"/>
-    <path d="M969.6 667.4 L1021.3 630.7"/>
-    <path d="M969.6 667.4 L1021.3 630.7"/>
-    <path d="M935.6 728.7 L910.4 769.5"/>
-    <path d="M910.4 769.5 L870.6 787.1"/>
-    <path d="M870.6 787.1 L794.1 786.5"/>
+    <path d="M995.8 748.4 L943.6 719.6"/>
+    <path d="M943.6 719.6 L955.8 685.2"/>
+    <path d="M955.8 685.2 L983.4 649.5"/>
+    <path d="M955.8 685.2 L927.5 737.9"/>
+    <path d="M983.4 649.5 L922.9 614.3"/>
+    <path d="M983.4 649.5 L1031.6 621.1"/>
+    <path d="M927.5 737.9 L910.4 769.5"/>
+    <path d="M910.4 769.5 L859.7 787.1"/>
+    <path d="M859.7 787.1 L794.1 786.5"/>
     <path d="M794.1 786.5 L695.8 768.2"/>
-    <path d="M695.8 768.2 L700.4 838.9"/>
+    <path d="M695.8 768.2 L694.1 826.1"/>
     <path d="M695.8 768.2 L653.7 760.6"/>
     <path d="M653.7 760.6 L619.5 756.8"/>
     <path d="M619.5 756.8 L555.5 749.7"/>
@@ -156,15 +190,18 @@
     <path d="M859.5 462.1 L859.6 522.8"/>
     <path d="M859.6 522.8 L865.5 585.5"/>
     <path d="M865.5 585.5 L922.9 614.3"/>
-    <path d="M865.5 585.5 L808.8 589.8"/>
-    <path d="M1021.3 630.7 L1073.2 597.9"/>
-    <path d="M808.8 589.8 L664.1 587.3"/>
+    <path d="M865.5 585.5 L822.6 589.7"/>
+    <path d="M983.4 649.5 L1031.6 621.1"/>
+    <path d="M1031.6 621.1 L1076.2 615.3"/>
+    <path d="M1076.2 615.3 L1070.2 580.5"/>
+    <path d="M822.6 589.7 L795 589.9"/>
+    <path d="M795 589.9 L664.1 587.3"/>
     <path d="M664.1 587.3 L597.3 583.7"/>
     <path d="M597.3 583.7 L546.2 575.1"/>
     <path d="M565.1 1347 L512.6 1298.5"/>
     <path d="M512.6 1298.5 L499.8 1249.7"/>
     <path d="M499.8 1249.7 L495.9 1217.3"/>
-    <path d="M535.5 1188.3 L529.9 1105.7"/>
+    <path d="M535.5 1188.3 L529.8 1115.9"/>
     <path d="M535.5 1188.3 L632 1171.3"/>
     <path d="M632 1171.3 L726.6 1208.7"/>
     <path d="M726.6 1208.7 L858.3 1193.2"/>
@@ -172,18 +209,21 @@
     <path d="M898.5 1193.1 L958.5 1198.9"/>
     <path d="M1167.4 1210.8 L1429.5 1264.5"/>
     <path d="M1429.5 1264.5 L1565.2 1260.1"/>
-    <path d="M1364.6 718.9 L1325.7 719.2"/>
+    <path d="M1377.3 718.9 L1351.9 719"/>
+    <path d="M1351.9 719 L1325.7 719.2"/>
     <path d="M1325.7 719.2 L1234.9 714.7"/>
     <path d="M1234.9 714.7 L1167.5 671.8"/>
-    <path d="M1167.5 671.8 L1119.4 655.1"/>
-    <path d="M1073.2 597.9 L1128.5 503.1"/>
+    <path d="M1167.5 671.8 L1131.3 656"/>
+    <path d="M1131.3 656 L1107.5 654.1"/>
+    <path d="M1070.2 580.5 L1128.5 503.1"/>
     <path d="M1128.5 503.1 L1155.7 474.6"/>
     <path d="M1155.7 474.6 L1180.3 424.7"/>
     <path d="M1180.3 424.7 L1233.6 366.1"/>
     <path d="M1233.6 366.1 L1364.5 348"/>
     <path d="M1364.5 348 L1401.4 264.8"/>
-    <path d="M1401.4 264.8 L1402.4 212.2"/>
-    <path d="M1402.4 212.2 L1464.5 181.9"/>
+    <path d="M1401.4 264.8 L1401 226.8"/>
+    <path d="M1401 226.8 L1403.7 197.6"/>
+    <path d="M1403.7 197.6 L1464.5 181.9"/>
     <path d="M1464.5 181.9 L1528.7 179.2"/>
     <path d="M1528.7 179.2 L1653.7 200.3"/>
     <path d="M1653.7 200.3 L1849.8 222.3"/>
@@ -193,19 +233,21 @@
     <path d="M2214.5 284.5 L2312 253.4"/>
     <path d="M2312 253.4 L2368.5 248.9"/>
     <path d="M2464.1 271 L2368.5 248.9"/>
-    <path d="M495.9 1217.3 L529.9 1105.7"/>
-    <path d="M529.9 1105.7 L546.3 1041.3"/>
+    <path d="M495.9 1217.3 L529.8 1115.9"/>
+    <path d="M529.8 1115.9 L546.3 1041.3"/>
     <path d="M546.3 1041.3 L632.8 1018.3"/>
     <path d="M632.8 1018.3 L691.1 981.7"/>
     <path d="M691.1 981.7 L711.1 923.1"/>
-    <path d="M711.1 923.1 L700.4 838.9"/>
-    <path d="M1021.3 630.7 L1059.2 648.6"/>
-    <path d="M1073.2 597.9 L1059.2 648.6"/>
-    <path d="M1119.4 655.1 L1059.2 648.6"/>
+    <path d="M711.1 923.1 L706.7 851.8"/>
+    <path d="M706.7 851.8 L694.1 826.1"/>
+    <path d="M1011 621.9 L1031.6 621.1"/>
+    <path d="M1031.6 621.1 L1059.2 648.6"/>
+    <path d="M1076.2 615.3 L1059.2 648.6"/>
+    <path d="M1107.5 654.1 L1059.2 648.6"/>
   </g>
   <g fill="#ffffaa">
-    <use href="#star" transform="translate(1219.2 1892.2) scale(0.3600)"><title>Downtown Long Beach Station</title></use>
-    <use href="#star" transform="translate(1226.7 1841.5) scale(0.3600)"><title>Anaheim Street Station</title></use>
+    <g mask="url(#over0)"><use href="#star" transform="translate(1226.6 1878.9) scale(0.3600)"><title>5th Street Station</title></use></g>
+    <g mask="url(#over1)"><use href="#star" transform="translate(1226.7 1841.5) scale(0.3600)"><title>Anaheim Street Station</title></use></g>
     <use href="#star" transform="translate(1226.8 1808.6) scale(0.3600)"><title>Pacific Coast Hwy Station</title></use>
     <use href="#star" transform="translate(1225.1 1727.1) scale(0.3600)"><title>Willow Street Station</title></use>
     <use href="#star" transform="translate(1201.5 1669.1) scale(0.3600)"><title>Wardlow Station</title></use>
@@ -216,12 +258,12 @@
     <use href="#star" transform="translate(494.6 1280.5) scale(0.3600)"><title>Douglas Station</title></use>
     <use href="#star" transform="translate(1411.5 1246.5) scale(0.3600)"><title>Lakewood Blvd Station</title></use>
     <use href="#star" transform="translate(1547.2 1242.1) scale(0.3600)"><title>Norwalk Station</title></use>
-    <use href="#star" transform="translate(481.8 1231.7) scale(0.3600)"><title>El Segundo Station</title></use>
+    <g mask="url(#over12)"><use href="#star" transform="translate(481.8 1231.7) scale(0.3600)"><title>El Segundo Station</title></use></g>
     <use href="#star" transform="translate(477.9 1199.3) scale(0.3600)"><title>Mariposa Station</title></use>
     <use href="#star" transform="translate(1149.4 1192.8) scale(0.3600)"><title>Lynwood Station</title></use>
     <use href="#star" transform="translate(708.6 1190.7) scale(0.3600)"><title>Crenshaw Station</title></use>
     <use href="#star" transform="translate(940.5 1180.9) scale(0.3600)"><title>Avalon Station</title></use>
-    <use href="#star" transform="translate(840.3 1175.2) scale(0.3600)"><title>Vermont / Athens Station</title></use>
+    <g mask="url(#over17)"><use href="#star" transform="translate(840.3 1175.2) scale(0.3600)"><title>Vermont / Athens Station</title></use></g>
     <use href="#star" transform="translate(880.5 1175.1) scale(0.3600)"><title>Harbor Freeway Station</title></use>
     <use href="#star" transform="translate(517.5 1170.3) scale(0.3600)"><title>Aviation / Imperial Station</title></use>
     <use href="#star" transform="translate(614 1153.3) scale(0.3600)"><title>Hawthorne / Lennox Station</title></use>
@@ -234,39 +276,45 @@
     <use href="#star" transform="translate(693.1 905.1) scale(0.3600)"><title>Hyde Park Station</title></use>
     <use href="#star" transform="translate(1023.3 903) scale(0.3600)"><title>Slauson Station</title></use>
     <use href="#star" transform="translate(1023.7 838.8) scale(0.3600)"><title>Vernon Station</title></use>
-    <use href="#star" transform="translate(682.4 820.9) scale(0.3600)"><title>Leimert Park Station</title></use>
+    <g mask="url(#over30)"><use href="#star" transform="translate(688.7 833.8) scale(0.3600)"><title>Leimert Park Station</title></use></g>
+    <use href="#star" transform="translate(676.1 808.1) scale(0.3600)"><title>Martin Luther King Jr Station</title></use>
     <use href="#star" transform="translate(87 786.3) scale(0.3600)"><title>Downtown Santa Monica Station</title></use>
-    <use href="#star" transform="translate(852.6 769.1) scale(0.3600)"><title>Expo Park / USC Station</title></use>
+    <use href="#star" transform="translate(841.7 769.1) scale(0.3600)"><title>Expo / Vermont Station</title></use>
     <use href="#star" transform="translate(776.1 768.5) scale(0.3600)"><title>Expo / Western Station</title></use>
     <use href="#star" transform="translate(1024.7 762.9) scale(0.3600)"><title>Washington Station</title></use>
-    <use href="#star" transform="translate(892.4 751.5) scale(0.3600)"><title>Jefferson / USC Station</title></use>
+    <g mask="url(#over36)"><use href="#star" transform="translate(892.4 751.5) scale(0.3600)"><title>Jefferson / USC Station</title></use></g>
     <use href="#star" transform="translate(128.7 744.9) scale(0.3600)"><title>17th Street / SMC Station</title></use>
-    <use href="#star" transform="translate(635.7 742.6) scale(0.3600)"><title>Farmdale Station</title></use>
+    <g mask="url(#over38)"><use href="#star" transform="translate(635.7 742.6) scale(0.3600)"><title>Farmdale Station</title></use></g>
     <use href="#star" transform="translate(601.5 738.8) scale(0.3600)"><title>Expo / La Brea / Ethel Bradley Station</title></use>
     <use href="#star" transform="translate(537.5 731.7) scale(0.3600)"><title>La Cienega / Jefferson Station</title></use>
     <use href="#star" transform="translate(977.8 730.4) scale(0.3600)"><title>San Pedro Street Station</title></use>
     <use href="#star" transform="translate(473.8 724.5) scale(0.3600)"><title>Culver City Station</title></use>
     <use href="#star" transform="translate(171.3 723.1) scale(0.3600)"><title>26th Street / Bergamot Station</title></use>
+    <g mask="url(#over44)"><use href="#star" transform="translate(909.5 719.9) scale(0.3600)"><title>LATTC / Ortho Institute Station</title></use></g>
     <use href="#star" transform="translate(416.2 717.9) scale(0.3600)"><title>Palms Station</title></use>
-    <use href="#star" transform="translate(917.6 710.7) scale(0.3600)"><title>Grand / LATTC Station</title></use>
     <use href="#star" transform="translate(232.6 706.5) scale(0.3600)"><title>Expo / Bundy Station</title></use>
-    <use href="#star" transform="translate(1307.7 701.2) scale(0.3600)"><title>Maravilla Station</title></use>
-    <use href="#star" transform="translate(1346.6 700.9) scale(0.3600)"><title>East LA Civic Center Station</title></use>
+    <g mask="url(#over47)"><use href="#star" transform="translate(925.6 701.6) scale(0.3600)"><title>Grand / LATTC Station</title></use></g>
+    <g mask="url(#over48)"><use href="#star" transform="translate(1307.7 701.2) scale(0.3600)"><title>Maravilla Station</title></use></g>
+    <g mask="url(#over49)"><use href="#star" transform="translate(1333.9 701) scale(0.3600)"><title>East LA Civic Center Station</title></use></g>
+    <use href="#star" transform="translate(1359.3 700.9) scale(0.3600)"><title>Atlantic Station</title></use>
     <use href="#star" transform="translate(1216.9 696.7) scale(0.3600)"><title>Indiana Station</title></use>
-    <use href="#star" transform="translate(303.1 690) scale(0.3600)"><title>Expo / Sepulveda Station</title></use>
+    <g mask="url(#over52)"><use href="#star" transform="translate(303.1 690) scale(0.3600)"><title>Expo / Sepulveda Station</title></use></g>
     <use href="#star" transform="translate(339.6 683.7) scale(0.3600)"><title>Westwood / Rancho Park Station</title></use>
-    <use href="#star" transform="translate(1149.5 653.8) scale(0.3600)"><title>Soto Station</title></use>
-    <use href="#star" transform="translate(1101.4 637.1) scale(0.3600)"><title>Mariachi Plaza / Boyle Heights Station</title></use>
-    <use href="#star" transform="translate(1003.3 612.7) scale(0.3600)"><title>Pershing Square Station</title></use>
+    <g mask="url(#over54)"><use href="#star" transform="translate(1149.5 653.8) scale(0.3600)"><title>Soto Station</title></use></g>
+    <g mask="url(#over55)"><use href="#star" transform="translate(1113.3 638) scale(0.3600)"><title>Mariachi Plaza / Boyle Heights Station</title></use></g>
+    <g mask="url(#over56)"><use href="#star" transform="translate(1089.5 636.1) scale(0.3600)"><title>Pico / Aliso Station</title></use></g>
+    <g mask="url(#over57)"><use href="#star" transform="translate(1013.6 603.1) scale(0.3600)"><title>Civic Center / Grand Park Station</title></use></g>
     <use href="#star" transform="translate(904.9 596.3) scale(0.3600)"><title>Westlake / MacArthur Park Station</title></use>
-    <use href="#star" transform="translate(790.8 571.8) scale(0.3600)"><title>Wilshire / Normandie Station</title></use>
+    <g mask="url(#over59)"><use href="#star" transform="translate(777 571.9) scale(0.3600)"><title>Wilshire / Western Station</title></use></g>
+    <g mask="url(#over60)"><use href="#star" transform="translate(804.6 571.7) scale(0.3600)"><title>Wilshire / Normandie Station</title></use></g>
     <use href="#star" transform="translate(646.1 569.3) scale(0.3600)"><title>Wilshire / La Brea Station</title></use>
     <use href="#star" transform="translate(579.3 565.7) scale(0.3600)"><title>Wilshire / Fairfax Station</title></use>
+    <g mask="url(#over63)"><use href="#star" transform="translate(1052.2 562.5) scale(0.3600)"><title>Chinatown Station</title></use></g>
     <use href="#star" transform="translate(528.2 557.1) scale(0.3600)"><title>Wilshire / La Cienega Station</title></use>
     <use href="#star" transform="translate(841.6 504.8) scale(0.3600)"><title>Vermont / Beverly Station</title></use>
-    <use href="#star" transform="translate(1110.5 485.1) scale(0.3600)"><title>Lincoln Heights / Cypress Park Station</title></use>
+    <g mask="url(#over66)"><use href="#star" transform="translate(1110.5 485.1) scale(0.3600)"><title>Lincoln Heights / Cypress Park Station</title></use></g>
     <use href="#star" transform="translate(1137.7 456.6) scale(0.3600)"><title>Heritage Square / Arroyo Station</title></use>
-    <use href="#star" transform="translate(841.5 444.1) scale(0.3600)"><title>Vermont / Santa Monica Station</title></use>
+    <g mask="url(#over68)"><use href="#star" transform="translate(841.5 444.1) scale(0.3600)"><title>Vermont / Santa Monica Station</title></use></g>
     <use href="#star" transform="translate(2877 423.5) scale(0.3600)"><title>Pomona North Station</title></use>
     <use href="#star" transform="translate(2817 409.2) scale(0.3600)"><title>La Verne / Fairplex Station</title></use>
     <use href="#star" transform="translate(841.5 408.7) scale(0.3600)"><title>Vermont / Sunset Station</title></use>
@@ -281,22 +329,24 @@
     <use href="#star" transform="translate(2446.1 253) scale(0.3600)"><title>Glendora Station</title></use>
     <use href="#star" transform="translate(2063.8 251) scale(0.3600)"><title>Duarte / City of Hope Station</title></use>
     <use href="#star" transform="translate(1928.8 248.2) scale(0.3600)"><title>Monrovia Station</title></use>
-    <use href="#star" transform="translate(1383.4 246.8) scale(0.3600)"><title>Fillmore Station</title></use>
+    <g mask="url(#over83)"><use href="#star" transform="translate(1383.4 246.8) scale(0.3600)"><title>Fillmore Station</title></use></g>
     <use href="#star" transform="translate(2294 235.4) scale(0.3600)"><title>Azusa Downtown Station</title></use>
     <use href="#star" transform="translate(2350.5 230.9) scale(0.3600)"><title>APU / Citrus College Station</title></use>
     <use href="#star" transform="translate(574.3 216.4) scale(0.3600)"><title>Universal / Studio City Station</title></use>
+    <g mask="url(#over87)"><use href="#star" transform="translate(1383 208.8) scale(0.3600)"><title>Del Mar Station</title></use></g>
     <use href="#star" transform="translate(1831.8 204.3) scale(0.3600)"><title>Arcadia Station</title></use>
-    <use href="#star" transform="translate(1384.4 194.2) scale(0.3600)"><title>Del Mar Station</title></use>
     <use href="#star" transform="translate(1635.7 182.3) scale(0.3600)"><title>Sierra Madre Villa Station</title></use>
+    <use href="#star" transform="translate(1385.7 179.6) scale(0.3600)"><title>Memorial Park Station</title></use>
     <use href="#star" transform="translate(1446.5 163.9) scale(0.3600)"><title>Lake Station</title></use>
     <use href="#star" transform="translate(1510.7 161.2) scale(0.3600)"><title>Allen Station</title></use>
     <use href="#star" transform="translate(521.4 87) scale(0.3600)"><title>North Hollywood Station</title></use>
     <use href="#star" transform="translate(1035.2 1168.4) scale(0.5580)"><title>Willowbrook - Rosa Parks Station</title></use>
-    <use href="#star" transform="translate(502 1077.8) scale(0.5580)"><title>Aviation / Century Station</title></use>
+    <use href="#star" transform="translate(501.9 1088) scale(0.5580)"><title>Aviation / Century Station</title></use>
     <use href="#star" transform="translate(667.9 740.3) scale(0.5580)"><title>Expo / Crenshaw E-Line Station</title></use>
-    <use href="#star" transform="translate(941.7 639.5) scale(0.5580)"><title>7th Street / Metro Center Station</title></use>
-    <use href="#star" transform="translate(1031.3 620.7) scale(0.5580)"><title>Little Tokyo / Arts District Station</title></use>
-    <use href="#star" transform="translate(1045.3 570) scale(0.5580)"><title>Union Station</title></use>
+    <g mask="url(#over97)"><use href="#star" transform="translate(927.9 657.3) scale(0.5580)"><title>Pico Station</title></use></g>
+    <use href="#star" transform="translate(955.5 621.6) scale(0.5580)"><title>7th Street / Metro Center Station</title></use>
+    <g mask="url(#over99)"><use href="#star" transform="translate(1031.3 620.7) scale(0.5580)"><title>Little Tokyo / Arts District Station</title></use></g>
+    <use href="#star" transform="translate(1048.3 587.4) scale(0.5580)"><title>Union Station</title></use>
     <use href="#star" transform="translate(837.6 557.6) scale(0.5580)"><title>Wilshire / Vermont Station</title></use>
   </g>
 </svg>

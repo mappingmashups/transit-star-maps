@@ -110,3 +110,37 @@ def test_graph(tmp_path):
               if {G.nodes[u]["name"], G.nodes[v]["name"]} == {"Station A", "Station B"})
     assert len(ab.coords) > 2
     assert G.edges[next(iter(G.edges))]["routes"]
+
+
+def test_close_neighbors_stay_separate():
+    """Stops 100 m apart are one star, unless a train runs directly between them."""
+    stations = {
+        "a": {"name": "A", "lon": 0.0, "lat": 0.0},
+        "b": {"name": "B", "lon": 0.0009, "lat": 0.0},  # ~100 m east
+        "c": {"name": "C", "lon": 0.0, "lat": 0.0009},  # ~100 m north
+    }
+    cfg = config._merge(config.DEFAULTS, {})
+    proj = network.LocalProjection.around([(s["lon"], s["lat"]) for s in stations.values()])
+    patterns = [{"stations": ["a", "b"]}]
+    mapping, stars = network.merge_stations(stations, cfg, proj, patterns)
+    assert mapping["a"] != mapping["b"]
+    assert mapping["a"] == mapping["c"]
+
+
+def test_partly_hidden_stars():
+    """Overlapping stars stay apart while enough of each shows."""
+    from shapely.geometry import LineString
+
+    from starmaps import render
+
+    def run(dx):
+        stations = [
+            {"id": "a", "name": "A", "rank": 1, "x": 0.0, "y": 0.0},
+            {"id": "b", "name": "B", "rank": 1, "x": dx, "y": 1.0},
+        ]
+        segments = [{"from": "a", "to": "b", "geometry": LineString([(0, 0), (dx, 1)])}]
+        return render.bury_hidden(stations, segments, lambda x, y: (x, y), {1: 100}, 5, 0.65)
+
+    assert len(run(80)[0]) == 2  # overlapping a little: a partial star
+    stations, segments = run(10)  # nearly on top of each other: one star
+    assert len(stations) == 1 and segments == []
