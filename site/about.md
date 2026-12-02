@@ -14,6 +14,14 @@ Bigger stars mark the places where lines meet or branch, like transfer stations 
 
 The stars are in their real locations, but the lines between them are drawn straight, the way constellations are drawn on star charts, rather than following every curve of the track. It turns out that makes them look much more like constellations.
 
+## Why is my station missing from the map?
+
+Most likely because it's very close to another station. Each map is printed about 10 inches wide, so in a busy downtown, stations a few blocks apart end up only a millimeter or two apart on the page, and their stars would overlap into a blob. Real constellations don't have stars piled on top of each other either. So wherever two stars would crowd each other, I combine them into a single star placed between them. This mostly happens downtown, where stations are closest together: Powell Street and Montgomery Street in San Francisco, Metro Center and Gallery Place in Washington, D.C., and a handful of stations in downtown Portland and Los Angeles. Across all the maps on this site, a little under 90 stations have been combined with a neighbor this way.
+
+A few stations are also combined because the agency's data lists them as separate stops right next to each other, like downtown Portland, where MAX runs on one-way streets and each stop has a platform on each street, a block apart.
+
+If your station is missing and you think it deserves its own star, or a combined star looks wrong, please [open an issue on GitHub](https://github.com/mappingmashups/transit-star-maps/issues) or [get in touch](https://mappingmashups.net). I can't promise every station will fit, but I'd like to hear about it, and sometimes a small change is all it takes.
+
 ## Why did you pick these cities? Why didn't you do city X? Will you do my city next?
 
 Not every city's subway network looks like a convincing constellation of stars in the sky.
