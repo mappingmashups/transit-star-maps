@@ -2636,7 +2636,7 @@
     "kind": "station",
     "id": "s40",
     "name": "S 25th",
-    "rank": 1,
+    "rank": 0,
     "degree": 2,
     "members": [
      "s40"
@@ -2656,7 +2656,7 @@
     "kind": "station",
     "id": "s41",
     "name": "Union Station",
-    "rank": 1,
+    "rank": 0,
     "degree": 2,
     "members": [
      "s41"
@@ -2676,7 +2676,7 @@
     "kind": "station",
     "id": "s42",
     "name": "Convention Center",
-    "rank": 1,
+    "rank": 0,
     "degree": 2,
     "members": [
      "s42"
@@ -2696,7 +2696,7 @@
     "kind": "station",
     "id": "s43",
     "name": "Theater District",
-    "rank": 1,
+    "rank": 0,
     "degree": 2,
     "members": [
      "s43"
@@ -2716,7 +2716,7 @@
     "kind": "station",
     "id": "s44",
     "name": "Old City Hall",
-    "rank": 1,
+    "rank": 0,
     "degree": 2,
     "members": [
      "s44"
@@ -2736,7 +2736,7 @@
     "kind": "station",
     "id": "s45",
     "name": "S 4th",
-    "rank": 1,
+    "rank": 0,
     "degree": 2,
     "members": [
      "s45"
@@ -2756,7 +2756,7 @@
     "kind": "station",
     "id": "s46",
     "name": "Stadium District",
-    "rank": 1,
+    "rank": 0,
     "degree": 2,
     "members": [
      "s46"
@@ -2776,7 +2776,7 @@
     "kind": "station",
     "id": "s47",
     "name": "Tacoma General",
-    "rank": 1,
+    "rank": 0,
     "degree": 2,
     "members": [
      "s47"
@@ -2796,7 +2796,7 @@
     "kind": "station",
     "id": "s48",
     "name": "6th Ave",
-    "rank": 1,
+    "rank": 0,
     "degree": 2,
     "members": [
      "s48"
@@ -2816,7 +2816,7 @@
     "kind": "station",
     "id": "s49",
     "name": "Hilltop District",
-    "rank": 1,
+    "rank": 0,
     "degree": 2,
     "members": [
      "s49"
@@ -2856,7 +2856,7 @@
     "kind": "station",
     "id": "s50",
     "name": "St Joseph",
-    "rank": 1,
+    "rank": 0,
     "degree": 2,
     "members": [
      "s50"
@@ -3376,7 +3376,7 @@
     "kind": "station",
     "id": "s75",
     "name": "Ainsworth",
-    "rank": 1,
+    "rank": 0,
     "degree": 2,
     "members": [
      "s75"
@@ -3396,7 +3396,7 @@
     "kind": "station",
     "id": "s76",
     "name": "Sprague",
-    "rank": 1,
+    "rank": 0,
     "degree": 2,
     "members": [
      "s76"
@@ -3416,7 +3416,7 @@
     "kind": "station",
     "id": "s77",
     "name": "Union",
-    "rank": 1,
+    "rank": 0,
     "degree": 2,
     "members": [
      "s77"
@@ -3436,7 +3436,7 @@
     "kind": "station",
     "id": "s78",
     "name": "Stevens",
-    "rank": 1,
+    "rank": 0,
     "degree": 2,
     "members": [
      "s78"
@@ -3456,7 +3456,7 @@
     "kind": "station",
     "id": "s79",
     "name": "Pearl",
-    "rank": 1,
+    "rank": 0,
     "degree": 2,
     "members": [
      "s79"

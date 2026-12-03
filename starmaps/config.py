@@ -63,6 +63,9 @@ DEFAULTS = {
         # Regexes for GTFS fare areas (stop_areas.txt) whose stations are minor
         # stops, drawn with style.minor_star_size_in (rank 0).
         "minor_areas": [],
+        # Regexes for route names (streetcar-like lines): stations served only
+        # by these routes are minor stops too.
+        "minor_routes": [],
     },
     "lines": {
         "simplify_m": 12,  # Douglas-Peucker tolerance in meters

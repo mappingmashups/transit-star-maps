@@ -66,3 +66,7 @@ stations:
     - Lynnwood City Center
     - SeaTac/Airport
   merge_distance_m: 150
+  # The T Line (Tacoma Link) is effectively a streetcar, with stops a few
+  # blocks apart: small stars, like Boston's street-running Green Line stops.
+  # Tacoma Dome and Tacoma Community College (line ends) keep full stars.
+  minor_routes: ["^T Line$"]

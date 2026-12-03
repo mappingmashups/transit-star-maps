@@ -464,10 +464,15 @@ def rank_stations(G, scfg):
         nbs = set(G.neighbors(n))
         d["degree"] = len(nbs)
         d["rank"] = 2 if len(nbs) >= scfg["transfer_degree"] else 1
-        # Minor stops (rank 0) are matched by fare area, but line ends and
-        # branch points always stay full stars.
-        if d["rank"] == 1 and len(nbs) == 2 and any(
-            re.search(p, a) for p in scfg["minor_areas"] for a in d.get("areas", [])
+        # Minor stops (rank 0) are matched by fare area, or by being served
+        # only by minor routes, but line ends and branch points always stay
+        # full stars.
+        routes = {r for _, _, e in G.edges(n, data=True) for r in e.get("routes", ())}
+        if d["rank"] == 1 and len(nbs) == 2 and (
+            any(re.search(p, a) for p in scfg["minor_areas"] for a in d.get("areas", []))
+            or (scfg["minor_routes"] and routes and all(
+                any(re.search(p, str(r)) for p in scfg["minor_routes"]) for r in routes
+            ))
         ):
             d["rank"] = 0
         d["rank"] = overrides.get(_key(d["name"]), overrides.get(_key(n), d["rank"]))

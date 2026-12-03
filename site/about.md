@@ -8,7 +8,7 @@ Each map is a city's subway or light rail network drawn as a constellation. Ever
 
 ## What do the bigger and smaller stars mean?
 
-Bigger stars mark the places where lines meet or branch, like transfer stations and junctions, plus a few line ends and landmark stations I wanted to stand out. On some maps there are also small, faint stars: in Boston, for example, those are the Green Line's street-running trolley stops, which are much closer together than the subway stations.
+Bigger stars mark the places where lines meet or branch, like transfer stations and junctions, plus a few line ends and landmark stations I wanted to stand out. On some maps there are also small, faint stars: in Boston, those are the Green Line's street-running trolley stops, and in Seattle, the stops on Tacoma's T Line, which runs like a streetcar. Their stops are much closer together than the subway and light rail stations.
 
 ## Why straight lines?
 
@@ -16,7 +16,7 @@ The stars are in their real locations, but the lines between them are drawn stra
 
 ## Why is my station missing from the map?
 
-Most likely because it's very close to another station. Each map is printed about 10 inches wide, so in a busy downtown, stations a few blocks apart end up only a millimeter or two apart on the page. Where stars overlap, I let one sit partly in front of the other, like a tight cluster of stars in the night sky. But when a star would be almost completely hidden behind its neighbors, I combine it with the star in front of it. This mostly happens downtown, where stations are closest together: Montgomery Street in San Francisco, Metro Center in Washington, D.C., and a handful of stations in downtown Portland, Los Angeles, and Tacoma. Across all the maps on this site, about 50 stations have been combined with a neighbor this way.
+Most likely because it's very close to another station. Each map is printed about 10 inches wide, so in a busy downtown, stations a few blocks apart end up only a millimeter or two apart on the page. Where stars overlap, I let one sit partly in front of the other, like a tight cluster of stars in the night sky. But when a star would be almost completely hidden behind its neighbors, I combine it with the star in front of it. This mostly happens downtown, where stations are closest together: Montgomery Street in San Francisco, Metro Center in Washington, D.C., and a handful of stations in downtown Portland, Los Angeles, and Tacoma. Across all the maps on this site, about 45 stations have been combined with a neighbor this way.
 
 A few stations are also combined because the agency's data lists them as separate stops right next to each other, like downtown Portland, where MAX runs on one-way streets and each stop has a platform on each street, a block apart.
 
