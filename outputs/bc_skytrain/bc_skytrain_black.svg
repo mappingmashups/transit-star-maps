@@ -50,7 +50,6 @@
     <use href="#star" transform="translate(2470.9 184.2) scale(0.6300)" stroke-width="33.33"/>
     <use href="#star" transform="translate(573.9 171) scale(0.6300)" stroke-width="33.33"/>
     <use href="#star" transform="translate(2846.5 156.8) scale(0.6300)" stroke-width="33.33"/>
-    <use href="#star" transform="translate(499.3 100.5) scale(0.6300)" stroke-width="33.33"/>
     <use href="#star" transform="translate(2863.5 98.4) scale(0.6300)" stroke-width="33.33"/>
     <use href="#star" transform="translate(433.2 1075.5) scale(0.9765)" stroke-width="21.51"/>
     <use href="#star" transform="translate(2020.9 973.8) scale(0.9765)" stroke-width="21.51"/>
@@ -66,11 +65,9 @@
     <mask id="over35" maskUnits="userSpaceOnUse" x="789.8" y="317.7" width="65" height="65"><rect x="789.8" y="317.7" width="65" height="65" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(847.7 336.5) scale(0.9765)" stroke-width="12.29"/></g></mask>
     <mask id="over43" maskUnits="userSpaceOnUse" x="572.9" y="170" width="65" height="65"><rect x="572.9" y="170" width="65" height="65" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(538 82.4) scale(0.9765)" stroke-width="12.29"/></g></mask>
     <mask id="over44" maskUnits="userSpaceOnUse" x="2845.5" y="155.8" width="65" height="65"><rect x="2845.5" y="155.8" width="65" height="65" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(2863.5 98.4) scale(0.6300)" stroke-width="19.05"/></g></mask>
-    <mask id="over45" maskUnits="userSpaceOnUse" x="498.3" y="99.5" width="65" height="65"><rect x="498.3" y="99.5" width="65" height="65" fill="#fff"/><g fill="#000" stroke="#000" stroke-linejoin="round"><use href="#star" transform="translate(538 82.4) scale(0.9765)" stroke-width="12.29"/></g></mask>
   </defs>
   <rect width="3000" height="1533" fill="#000000"/>
   <g mask="url(#gaps)" fill="none" stroke="#d3d3d3" stroke-width="8.4" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M586.9 131.3 L530.8 132"/>
     <path d="M105 1138.6 L252.1 1152"/>
     <path d="M252.1 1152 L335.6 1111.4"/>
     <path d="M407 1428.3 L406.4 1354.2"/>
@@ -84,8 +81,7 @@
     <path d="M559.7 533.5 L564.5 384.3"/>
     <path d="M564.5 384.3 L560.7 341.6"/>
     <path d="M560.7 341.6 L512.4 254.5"/>
-    <path d="M512.4 254.5 L530.8 132"/>
-    <path d="M586.9 131.3 L530.8 132"/>
+    <path d="M512.4 254.5 L586.9 131.3"/>
     <path d="M822.3 350.2 L896.6 385.3"/>
     <path d="M896.6 385.3 L1065.2 426.9"/>
     <path d="M896.6 385.3 L668.7 269.7"/>
@@ -105,7 +101,6 @@
     <path d="M2631.1 224.3 L2831.3 255.4"/>
     <path d="M2831.3 255.4 L2878 188.3"/>
     <path d="M2878 188.3 L2895 129.9"/>
-    <path d="M530.8 132 L586.9 131.3"/>
     <path d="M586.9 131.3 L605.4 202.5"/>
     <path d="M605.4 202.5 L668.7 269.7"/>
     <path d="M989.1 543.5 L1059.8 588"/>
@@ -171,7 +166,6 @@
     <use href="#star" transform="translate(2470.9 184.2) scale(0.6300)"><title>Moody Centre Station</title></use>
     <g mask="url(#over43)"><use href="#star" transform="translate(573.9 171) scale(0.6300)"><title>Stadium-Chinatown Station</title></use></g>
     <g mask="url(#over44)"><use href="#star" transform="translate(2846.5 156.8) scale(0.6300)"><title>Lincoln Station</title></use></g>
-    <g mask="url(#over45)"><use href="#star" transform="translate(499.3 100.5) scale(0.6300)"><title>Burrard Station</title></use></g>
     <use href="#star" transform="translate(2863.5 98.4) scale(0.6300)"><title>Lafarge Lake-Douglas Station</title></use>
     <use href="#star" transform="translate(433.2 1075.5) scale(0.9765)"><title>Bridgeport Station</title></use>
     <use href="#star" transform="translate(2020.9 973.8) scale(0.9765)"><title>Columbia Station</title></use>

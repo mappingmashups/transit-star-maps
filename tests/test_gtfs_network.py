@@ -144,3 +144,23 @@ def test_partly_hidden_stars():
     assert len(run(80)[0]) == 2  # overlapping a little: a partial star
     stations, segments = run(10)  # nearly on top of each other: one star
     assert len(stations) == 1 and segments == []
+
+
+def test_combine_named():
+    """stations.combine draws a group as one star at its main station."""
+    from shapely.geometry import LineString
+
+    from starmaps import render
+
+    stations = [
+        {"id": "w", "name": "Waterfront", "rank": 2, "degree": 2, "x": 0.0, "y": 0.0},
+        {"id": "b", "name": "Burrard", "rank": 1, "degree": 2, "x": -5.0, "y": 0.0},
+        {"id": "s", "name": "Stadium", "rank": 1, "degree": 1, "x": 50.0, "y": 0.0},
+    ]
+    segments = [
+        {"from": "w", "to": "b", "geometry": LineString([(0, 0), (-5, 0)])},
+        {"from": "b", "to": "s", "geometry": LineString([(-5, 0), (50, 0)])},
+    ]
+    stations, segments = render.combine_named(stations, segments, [["waterfront", "Burrard"]])
+    assert sorted(s["name"] for s in stations) == ["Stadium", "Waterfront"]
+    assert [(g["from"], g["to"], g["geometry"].coords[0]) for g in segments] == [("w", "s", (0.0, 0.0))]

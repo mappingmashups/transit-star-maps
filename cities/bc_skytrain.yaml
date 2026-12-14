@@ -10,6 +10,13 @@ source:
 style:
   star_size_in: 0.21
 stations:
+  # Downtown, Waterfront, Burrard, Granville and Vancouver City Centre are all
+  # within about 600 m (0.2 in on the page), and the Expo Line loops through
+  # three of them: drawn separately, the two lines can't be told apart. One
+  # star at Waterfront, the Expo Line leaving it for Stadium and the Canada
+  # Line for Yaletown.
+  combine:
+    - [Waterfront Station, Burrard Station, Granville Station, Vancouver City Centre Station]
   # Extra large stars: line ends and landmark stations.
   large:
     - Waterfront Station

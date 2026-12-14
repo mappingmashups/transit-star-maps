@@ -81,6 +81,32 @@ def apply_overrides(stations, scfg):
     return out
 
 
+def combine_named(stations, segments, groups):
+    """Draw each group of stations (`stations.combine`, names or ids) as one
+    star, at the place of its main station (the largest, best connected).
+    For downtowns too tight to show every station clearly at map scale."""
+    key = lambda v: str(v).strip().lower()  # noqa: E731
+    clusters, used = [], set()
+    for group in groups:
+        names = {key(g) for g in group}
+        members = [s for s in stations if key(s["name"]) in names or key(s["id"]) in names]
+        found = {key(s["name"]) for s in members} | {key(s["id"]) for s in members}
+        if names - found:
+            print(f"  note: combine entries not found: {sorted(names - found)}")
+        if len(members) > 1:
+            clusters.append(members)
+            used.update(id(s) for s in members)
+    if not clusters:
+        return stations, segments
+    clusters += [[s] for s in stations if id(s) not in used]
+
+    def place(c):
+        main = max(c, key=lambda s: (s["rank"], s.get("degree", 0)))
+        return main["x"], main["y"]
+
+    return _combine(clusters, segments, place)
+
+
 def declutter(stations, segments, min_px, px_per_m, rank_scale=None):
     """Combine stars that would sit closer than `min_px` on the page.
 
@@ -137,6 +163,8 @@ def _combine(clusters, segments, place):
         a, b = rep.get(seg["from"]), rep.get(seg["to"])
         if a is not None and a is b:
             continue
+        # Point the line at the new stars, so a later merge finds it.
+        seg = {**seg, "from": a["id"] if a else seg["from"], "to": b["id"] if b else seg["to"]}
         coords = list(seg["geometry"].coords)
         for end in (a, b):
             if end is None:
@@ -167,6 +195,10 @@ def bury_hidden(stations, segments, to_px, sizes, star_gap, min_visible):
     visible piece of a star is less than `min_visible` of the whole star, it
     is merged into the star covering most of it, which keeps its place.
     Repeats until every star shows enough of itself.
+
+    This can join stations on different lines. Where that misleads (two
+    lines seeming to share a segment, as in downtown Vancouver), list the
+    stations under `stations.combine` in the city config instead.
     """
     if min_visible <= 0:
         return stations, segments
@@ -209,6 +241,7 @@ def svg(stations, segments, cfg, variant: str = "black") -> str:
     to_px, W, H = layout(stations, segments, cfg)
     if st["minor_star_size_in"] <= 0:
         stations = [s for s in stations if s["rank"] != 0]
+    stations, segments = combine_named(stations, segments, cfg["stations"]["combine"])
     p0, p1 = to_px(0, 0), to_px(1000, 0)
     stations, segments = declutter(
         stations, segments, st["min_star_spacing_in"] * dpi, math.dist(p0, p1) / 1000,

@@ -57,6 +57,9 @@ DEFAULTS = {
         "name_strip": None,
         "name_merge_m": 800,
         "drop": [],  # station names/ids to leave out
+        # Groups of station names/ids drawn as one star, at the main
+        # station's place. Unlike `merge`, applied at render time.
+        "combine": [],
         "rank": {},  # name -> star rank (0 minor, 1 regular, 2 large) overrides
         "large": [],  # names (or ids) of stations that get a large star anyway
         "transfer_degree": 3,  # stations with this many neighbors get a large star
