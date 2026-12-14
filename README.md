@@ -86,6 +86,8 @@ The build also renders `docs/social-card.png` (1200 × 630), the image shown whe
 
 The About & FAQ page is written in `site/about.md` (Markdown); each map's data credit on that page comes from `credit:` in its city config. Print-ready files for the maps on the site are collected in `outputs/print/` by `scripts/export_print.py`.
 
+Each map's design has a version number, kept in `site/versions.yaml` with the date each version went on sale on Zazzle, so an order can be matched to the design it was printed with. v1 is the original 2015 TileMill design, v2 the November 2026 rebuild, v3 the partial-star update. The print files are named with the current version (`transit-star-map-bart-v3.png`), and the Zazzle title includes it (`outputs/print/LISTINGS.md`). Once a version has a date, the export keeps its print file as uploaded; if a later render changes the design, it keeps the old file and warns you to add a new version.
+
 To add a map, render it, add a line to `site/maps.yaml` (place, system name, Zazzle link), and rebuild. Edit `site/index.template.html`, not `docs/index.html`. The custom domain is set in `site/CNAME`, which the build copies to `docs/CNAME`.
 
 `docs/404.html` sends old addresses from the Tumblr-era site home; old map posts (`/post/<id>/...`, listed under `old_posts` in `site/maps.yaml`) open at that map's card.

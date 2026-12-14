@@ -1,0 +1,41 @@
+# Design versions of each map sold on Zazzle, so an order can be matched to
+# the design it was printed with by its purchase date.
+#
+# Each map lists its versions and the date that version went on sale
+# (uploaded to Zazzle). A version without a date is the next design, not
+# uploaded yet. When you upload it, put the date in, and from then on
+# scripts/export_print.py keeps that version's print file as it is: if a
+# later render changes the design, it keeps the uploaded file and warns you
+# to add a new version instead.
+#
+# The highest version is the current one. Its number goes in the print
+# file's name (transit-star-map-bart-v3.png) and in the Zazzle title
+# ("Transit Star Map v3: BART (...)"); see outputs/print/LISTINGS.md.
+
+# What each version number means, across all maps. Versions are design
+# generations, so a map first made in 2026 starts at v2.
+notes:
+  1: >-
+    The original TileMill designs (2015), for sale before 2026. Print files
+    in legacy/outputs/.
+  2: >-
+    Rebuilt from each agency's current data with the Python pipeline
+    (November 2026). Print files in outputs/print/ at commit d2cec81.
+  3: >-
+    Overlapping stations drawn as partial stars instead of being combined
+    into one star; Boston's Brigham Circle and Fenwood Road kept apart;
+    Tacoma Link (Seattle) stops as small stars.
+
+# map: {version: date on sale}
+maps:
+  bart:          {1: before 2026, 2: 2026-11-24, 3: null}
+  dc_metro:      {2: 2026-11-24, 3: null}
+  boston_mbta:   {2: 2026-11-24, 3: null}
+  montreal:      {1: before 2026, 2: 2026-11-24}
+  bc_skytrain:   {1: before 2026, 2: 2026-11-24, 3: null}
+  la_metro:      {1: before 2026, 2: 2026-11-24, 3: null}
+  toronto:       {1: before 2026, 2: 2026-11-24, 3: null}
+  trimet_max:    {1: before 2026, 2: 2026-11-24, 3: null}
+  seattle_st3:   {2: 2026-11-24, 3: null}
+  cahsr:         {2: 2026-11-24, 3: null}
+  atlanta_marta: {2: 2026-11-24}
